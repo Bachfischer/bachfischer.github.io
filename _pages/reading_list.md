@@ -12,6 +12,8 @@ A short paragraph about the books I read. Books are like wine, you like it or no
 
 ## 2026
 
+* **Not the End of the World: How We Can Be the First Generation to Build a Sustainable Planet** by *Hannah Ritchie*
+> My good friend Ulrike gifted me this book as a complement to *Factfulness*, which I read a while ago. I found it an inspiring read: well researched and with plenty of good data and charts that underpin the author's arguments about the progress we are making on climate change, food production and other challenges. Brilliant summary of many complex topics, and if you are interested in global sustainability, I can highly recommend this book. Thanks Ulrike!
 * **Nonviolent Communication: A Language of Life** by *Marshall B. Rosenberg*
 > A practical guide to communicating with empathy, built around four steps: observations, feelings, needs and requests. I first read this book quite some time ago, and coming back to it was a great recap. I don't agree with all of it (applying it too rigorously will definitely feel scripted). Still, I find it a helpful technique for personal relationships.
 * **Un verdor terrible** by *Benjamín Labatut*
